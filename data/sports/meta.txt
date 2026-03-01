@@ -1,0 +1,2 @@
+num_users:22686
+num_items:12301
